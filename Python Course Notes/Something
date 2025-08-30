@@ -1,0 +1,32 @@
+my_dict = {
+    "Tvisha": ['Damian', 'Dhairya', 'Jay Choradia', 'Agastya'],
+    "Damian": ['Tvisha', 'Viana', 'Para'],
+    "Dhairya": ['Tvisha', 'Hiya'],
+    "Pal": ['Adeesh', 'Dax'],
+    "Hiya": "Dhairya",
+    "Arham": "Vedika",
+    "Vedika": "Arham",
+    "Yagya": "Vivaana",
+    "Vivaana": "Yagya",
+    "Sameer": "Ananya",
+    "Ananya": "Sameer",
+    "Seherr": "Reywaan",
+    "Reywaan": "Seherr",
+    "Kshaunish": "Misha Shah",
+    "Misha Shah": "Kshaunish",
+    "Para": "Damian",
+    "Viana": "Damian",
+    "Vani": "Vraj",
+    "Vraj": "Vani",
+    "Adeesh": "Pal",
+    "Dax": "Pal",
+    "Jay Choradia": "Tvisha",
+    "Agastya": "Tvisha",
+    "Angel": "Yuvi",
+    "Yuvi": "Angel",
+    "Anant": "Parshvi"
+}
+
+listofrelationships = print(str("1. Damian\n2. Tvisha\n3. Vedika\n4. Ananya\n5. Seherr\n6. Reywaan\n7. Kshaunish\n8. Misha Shah\n9. Para\n10. Viana\n11. Vani\n12. Vraj\n13. Adeesh\n14. Dax\n15. Jay Choradia\n16. Agastya\n17. Angel\n18. Yuvi\n19. Pal\n20. Yuvi\n21. Sameer\n22. Anant\n23. Parshvi"))
+print("Enter the serial number of someone to know a secret about them: ")
+input_number = int(input())

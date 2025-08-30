@@ -1,0 +1,11 @@
+A variable cannot start with any number 
+
+A varibale cannot contain a Whit space use underscores instead
+
+A variable can only contain Alphabets, Digits, and underscores
+
+A variable name can only start with a Alphabet or underscores
+
+If there are two variables A (Capital) a (Non-Capital)
+and a equals 10 and A equals 20 so if you print the lowercase 
+once it prints 10 and if the uppercase once it prints 20.
